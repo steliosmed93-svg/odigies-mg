@@ -990,6 +990,58 @@ a.card.lk{transition:border-color .15s;cursor:pointer}a.card.lk:hover{border-col
 .snip.drs{color:var(--ink2)}.snip.drs svg{color:var(--teal);vertical-align:-2px}
 .pbr{color:var(--teal);font-size:12.5px;font-weight:500}
 @media (max-width:700px){.dt thead{display:none}.dt,.dt tbody,.dt tr,.dt td{display:block;width:auto!important}.dt tr{border-top:1px solid var(--line);padding:10px 12px}.dt tbody tr:first-child{border-top:0}.dt td{border:0;padding:2px 0}.dt td.dd{margin-top:4px;padding:8px 10px;background:var(--surface2);border-radius:6px}.dx td[rowspan]{margin-bottom:4px}.dx tr:not(.first){border-top:1px dashed var(--line)}}
+/* Γυναικολογική ογκολογία (Εργαλεία) */
+:root{--pur:#6d3fb0;--pursoft:#f1eafa;--oblu:#2b62b0;--oblusoft:#e8f0fb}
+[data-theme="dark"]{--pur:#c7a6f5;--pursoft:#2a2140;--oblu:#8db4f2;--oblusoft:#1b2640}
+#onc{margin-top:8px}
+.onc-h{margin:36px 0 4px;font-size:24px}
+.onc-sub{margin:0 0 16px;color:var(--muted);font-size:14px;max-width:760px}
+.onc-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--sh);margin-bottom:16px;min-width:0}
+.onc-card h3{margin:0 0 4px;font-size:18px}
+.onc-card .d{margin:0 0 12px;color:var(--muted);font-size:13.5px}
+.oc-lab{display:block;font-size:13px;font-weight:600;margin:12px 0 5px;color:var(--muted)}
+.oc-sel{width:100%;padding:11px 12px;font:inherit;border:1px solid var(--line);border-radius:11px;background:var(--surface2);color:var(--ink)}
+.ogrid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:20px;align-items:start}
+.ogrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
+.k-ok{--k:var(--ok);--ks:var(--oksoft)}.k-rx{--k:var(--oblu);--ks:var(--oblusoft)}.k-pur{--k:var(--pur);--ks:var(--pursoft)}.k-bad{--k:var(--bad);--ks:var(--badsoft)}.k-warn{--k:var(--warn);--ks:var(--warnsoft)}.k-mut{--k:var(--muted);--ks:var(--surface2)}
+.ov{margin-top:12px;border-radius:14px;padding:14px 16px;background:var(--ks);border-left:4px solid var(--k)}
+.ov .big{font-size:19px;font-weight:700;line-height:1.25;color:var(--k)}
+.ov p{margin:7px 0 0;font-size:14px}
+.ov a,.orow a,.osrc a{font-weight:600;cursor:pointer}
+.ogl span{color:var(--muted);font-size:13px}
+.pill{display:inline-block;font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--k);color:#fff;line-height:1.4}
+[data-theme="dark"] .pill{color:#14121a}
+.ochips{display:flex;gap:7px;flex-wrap:wrap;margin:4px 0 12px}
+.ochip{border:1px solid var(--line);background:var(--surface);padding:6px 12px;border-radius:99px;font:inherit;font-size:13px;cursor:pointer;font-weight:500;display:inline-flex;gap:7px;align-items:center;color:var(--ink)}
+.ochip i{width:10px;height:10px;border-radius:50%;background:var(--k);flex:0 0 auto}
+.ochip.on{background:var(--ks);border-color:var(--k);color:var(--k);font-weight:600}
+.otab{display:flex;flex-direction:column;gap:7px}
+.ohd,.orow{display:grid;grid-template-columns:1.1fr 1fr 1.3fr 1.9fr;gap:14px}
+.ohd.st,.orow.st{grid-template-columns:1.1fr .45fr .9fr 3fr}
+.ohd{padding:0 16px 6px 20px;font-size:11.5px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.05em}
+.orow{align-items:center;padding:12px 14px 12px 16px;border:1px solid var(--line);border-left:4px solid var(--k);border-radius:12px;background:var(--surface);text-align:left;font:inherit;font-size:14px;color:var(--ink);width:100%;line-height:1.45}
+button.orow{cursor:pointer}
+button.orow:hover{background:var(--surface2)}
+.orow.on{background:var(--ks);box-shadow:inset 0 0 0 1px var(--k)}
+.orow b.nm{font-size:15px;display:block}
+.orow small{color:var(--muted);font-size:12.5px;display:block;margin-top:4px}
+.orule{margin-top:14px;border-radius:12px;padding:14px 16px;background:#1f3358;color:#fff;font-size:14px}
+.orule b{color:#f5c84c}
+.osrc{font-size:12.5px;color:var(--muted);margin:10px 0 0}
+.oqh{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin-bottom:6px}
+.oqc{font-size:22px;font-weight:700;margin:4px 0 12px}
+.oqc small{font-size:14px;color:var(--muted);font-weight:500}
+#onc .seg button:disabled{cursor:default}
+#onc .seg button.ok{background:var(--oksoft);border-color:var(--ok);color:var(--ok);font-weight:700}
+#onc .seg button.bad{background:var(--badsoft);border-color:var(--bad);color:var(--bad)}
+@media (max-width:900px){.ogrid,.ogrid2{grid-template-columns:1fr}}
+@media (max-width:760px){.ohd{display:none}.orow,.orow.st{grid-template-columns:1fr;gap:6px}.onc-card{padding:16px}}
+.onc-top{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:36px}
+.onc-top .onc-h{margin:0 0 4px}
+.olang{display:inline-flex;gap:3px;padding:3px;border-radius:11px;border:1px solid var(--line);background:var(--surface)}
+.olang button{border:0;background:none;font:inherit;font-size:13.5px;font-weight:700;padding:6px 13px;border-radius:8px;color:var(--muted);cursor:pointer}
+.olang button.on{background:var(--acc);color:#fff}
+[data-theme="dark"] .olang button.on{color:#1a0f16}
 </style>
 </head>
 <body>
@@ -2075,7 +2127,7 @@ function vHome(){
   const C=[["odigies","Κατευθυντήριες οδηγίες",`${CUR.length} οδηγίες ΕΜΓΕ με σύνοψη συστάσεων, σταδιοποίηση και σύνδεσμο στο επίσημο PDF.`],
     ["algorithmoi","Αλγόριθμοι",`${F.length} αλγόριθμοι βήμα-βήμα για επείγοντα και συχνά κλινικά σενάρια.`],
     ["doseis","Φάρμακα και δοσολογίες",`${DRALL.length} δοσολογίες από τις επίσημες οδηγίες, με τα ελληνικά σκευάσματα. Αναζήτηση και με εμπορική ονομασία.`],
-    ["ergaleia","Εργαλεία","Υπολογιστές ηλικίας κύησης, Bishop και άλλα."],
+    ["ergaleia","Εργαλεία","Υπολογιστές ηλικίας κύησης, Bishop, διατήρηση γονιμότητας και σταδιοποίηση στην ογκολογία."],
     ["rotiste","Ρωτήστε","Γράψτε ή πείτε μια κλινική ερώτηση· απάντηση μόνο από τις οδηγίες ΕΜΓΕ."]];
   return `<div class="hm">
   <h1>Οδηγίες ΕΜΓΕ</h1>
@@ -2241,6 +2293,136 @@ function bishopRes(){const s=Object.values(calc.b).reduce((a,b)=>a+Number(b),0);
 function puqeRes(){const s=Number(calc.q.n)+Number(calc.q.v)+Number(calc.q.r);
   const cat=s<=6?["Ήπια","Μη φαρμακευτικά μέτρα, τζίντζερ· 1η γραμμή πυριδοξίνη + δοξυλαμίνη."]:s<=12?["Μέτρια","Πυριδοξίνη + δοξυλαμίνη· αν δεν επαρκεί, 2η γραμμή (μετοκλοπραμίδη, ονδανσετρόνη κ.ά.)."]:["Σοβαρή","Έλεγχος για υπογκαιμία και ηλεκτρολύτες· IV υγρά με θειαμίνη, εξέταση νοσηλείας."];
   return `<div class="res"><div class="big">PUQE ${s} · ${cat[0]}</div><p>${cat[1]}</p><p><a data-go="f-nvp">Αλγόριθμος ναυτίας-εμέτων →</a></p></div>`}
+const {ONC,oncInner}=(()=>{
+/* ===== Γυναικολογική ογκολογία: διατήρηση γονιμότητας & σταδιοποίηση (αφίσες ESGO/EBCOG), ΕΛ/EN ===== */
+const ONC={lang:store.get("mg-onclang","el"),fc:"cx",fs:0,ff:"",sf:"",q:-1,qa:null,qok:0,qn:0,w:{a:0,p:0,i:0,h:0,s:0,m:0,n:0,c:0},ws:"I"};
+const L=x=>Array.isArray(x)?x[ONC.lang==="en"?1:0]:(x||"");
+const obb=s=>esc0(L(s)).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>");
+const OT={
+ h:["Γυναικολογική ογκολογία","Gynaecological oncology"],
+ sub:["Δύο διαδραστικές αφίσες. Δεν είναι οδηγίες της ΕΜΓΕ: βασίζονται σε ESGO/ESHRE/ESGE, FIGO και EBCOG Part 1. Όπου υπάρχει σχετική οδηγία ΕΜΓΕ, δίνεται σύνδεσμος.","Two interactive posters. These are not HSOG guidelines: they are based on ESGO/ESHRE/ESGE, FIGO and EBCOG Part 1. Links to related HSOG guidelines (in Greek) are given where available."],
+ fpT:["Διατήρηση γονιμότητας: μέχρι ποιο στάδιο;","Fertility preservation: up to which stage?"],
+ fpD:["Διαλέξτε καρκίνο και στάδιο, ή πατήστε μια γραμμή του πίνακα.","Choose a cancer and stage, or tap a row in the table."],
+ ca:["Καρκίνος","Cancer"],stage:["Στάδιο / κατάσταση","Stage / situation"],upto:["Μέχρι στάδιο","Up to stage"],cond:["Προϋποθέσεις","Prerequisites"],tx:["Θεραπεία που διατηρεί τη γονιμότητα","Fertility-sparing treatment"],txs:["Θεραπεία","Treatment"],
+ nocond:["Χωρίς ειδικές προϋποθέσεις στην αφίσα","No specific prerequisites on the poster"],all:["Όλα","All"],
+ rel:["Σχετική οδηγία ΕΜΓΕ:","Related HSOG guideline (Greek):"],relS:["Οδηγία ΕΜΓΕ Νο","HSOG guideline No"],
+ rule:["<b>Κανόνας:</b> Πρώτα πλήρης σταδιοποίηση (και πυελικοί λεμφαδένες) · διατηρούνται <b>η μήτρα και τουλάχιστον μέρος μίας ωοθήκης</b> · σάρκωμα μήτρας: ποτέ.","<b>Rule:</b> Complete staging first (including pelvic nodes) · preserve <b>the uterus and at least part of one ovary</b> · uterine sarcoma: never."],
+ fpSrc:["Πηγές: ESGO/ESHRE/ESGE fertility-sparing guidelines (ενδομήτριο 2023 · τράχηλος, ωοθήκη, borderline 2024). * Ελέγξτε τη γραμμή του υψηλού βαθμού επιθηλιακού καρκίνου στον πλήρη πίνακα της ESGO. EBCOG Part 1.","Sources: ESGO/ESHRE/ESGE fertility-sparing guidelines (endometrium 2023 · cervix, ovary, borderline 2024). * Check the high-grade epithelial row against the full ESGO table. EBCOG Part 1."],
+ pdfGr:["Αφίσα PDF (ελληνικά) ↓","Poster PDF (Greek) ↓"],pdfEn:["Αφίσα PDF (αγγλικά) ↓","Poster PDF (English) ↓"],
+ stT:["Πώς σταδιοποιείται κάθε καρκίνος","How each cancer is staged"],stD:["Φιλτράρετε ανά μέθοδο σταδιοποίησης.","Filter by staging method."],
+ method:["Μέθοδος","Method"],kp:["Κύρια σημεία","Key points"],
+ stRule:["<b>Πρακτικός κανόνας:</b> Τράχηλος και κόλπος σταδιοποιούνται κλινικά · η GTN έχει δικό της κλινικό σύστημα με score · όλα τα υπόλοιπα χειρουργικά.","<b>Rule of thumb:</b> Cervix and vagina are clinical · GTN has its own clinical system with a score · everything else is surgical."],
+ stSrc:["EBCOG Part 1 revision · συστήματα σταδιοποίησης όπως ισχύουν τον Δεκέμβριο 2026 (ενδομήτριο FIGO 2023· το ενσωματώνουν οι οδηγίες ESGO-ESTRO-ESP 2025).","EBCOG Part 1 revision · staging systems as current at December 2026 (endometrial FIGO 2023; ESGO-ESTRO-ESP 2025 guidelines incorporate it)."],
+ qT:["Τεστ: κλινική ή χειρουργική;","Quiz: clinical or surgical?"],qD:["Ελέγξτε αν θυμάστε ποιοι καρκίνοι σταδιοποιούνται κλινικά και ποιοι χειρουργικά.","Test whether you remember which cancers are staged clinically and which surgically."],
+ qGo:["Ξεκινήστε","Start"],qN:["Επόμενη","Next"],qQ:["Ερώτηση","Question"],qS:["Σωστές","Correct"],qOk:["Σωστό","Correct"],qNo:["Όχι ακριβώς","Not quite"],
+ gT:["GTN: στάδιο και προγνωστικό score","GTN: stage and prognostic score"],gD:["FIGO 2000 με βαθμολογία WHO.","FIGO 2000 with WHO scoring."],gSt:["Ανατομικό στάδιο FIGO","FIGO anatomical stage"],
+ gHi:["Υψηλός κίνδυνος","High risk"],gLo:["Χαμηλός κίνδυνος","Low risk"],gW:["Καταγράφεται ως «στάδιο:score», π.χ. «III:4».","Written as “stage:score”, e.g. “III:4”."],
+ gSrc:["Βαθμολογία κατά το σύστημα FIGO/WHO 2000. Η αφίσα δίνει μόνο τα όρια ≤ 6 / ≥ 7· οι τιμές ανά παράγοντα προστέθηκαν από το σύστημα FIGO/WHO.","Scoring per the FIGO/WHO 2000 system. The poster gives only the ≤ 6 / ≥ 7 thresholds; the per-factor points were added from the FIGO/WHO system."]
+};
+const FPL={all:[["Όλα τα στάδια","All stages"],"ok"],early:[["Μόνο πρώιμα","Early only"],"rx"],nout:[["Θεραπεία χωρίς επίδραση στη μήτρα","Treatment spares the uterus"],"pur"],no:[["Όχι","No"],"bad"]};
+const FPV={yes:[["Ναι, η γονιμότητα μπορεί να διατηρηθεί","Yes, fertility can be preserved"],"ok"],sel:[["Μόνο σε επιλεγμένες περιπτώσεις","Selected cases only"],"rx"],care:[["Μόνο με προσοχή *","Only with caution *"],"warn"],rare:[["Σπάνια","Rarely"],"pur"],nout:[["Ναι: η θεραπεία δεν επηρεάζει μήτρα και ωοθήκες","Yes: treatment does not affect uterus and ovaries"],"pur"],no:[["Όχι","No"],"bad"],nc:[["Δεν καλύπτεται από την αφίσα","Not covered by the poster"],"mut"]};
+const BEY=["Πέρα από το ανώτατο στάδιο της αφίσας.","Beyond the highest stage on the poster."];
+const FP=[
+ {id:"cx",ca:["Τράχηλος","Cervix"],lv:"early",b:["IB1 (≤ 2 cm)","IB1 (≤ 2 cm)"],b2:["IB2 (2 έως 4 cm): επιλεγμένες","IB2 (2 to 4 cm): selected"],
+  c:["Πλακώδες ή HPV-σχετιζόμενο αδενοκαρκίνωμα, **αρνητικοί πυελικοί λεμφαδένες**","Squamous or HPV-associated adenocarcinoma, **negative pelvic nodes**"],
+  t:["Κωνοειδής ή απλή τραχηλεκτομή (IA έως IB1, κριτήρια ConCerv) · **κοιλιακή ριζική τραχηλεκτομή** στο IB2 · NACT + τραχηλεκτομή: αδύναμα δεδομένα","Cone or simple trachelectomy (IA to IB1, ConCerv criteria) · **abdominal radical trachelectomy** in IB2 · NACT + trachelectomy: weak evidence"],g:["39"],
+  st:[["IA","yes",["Κωνοειδής ή απλή τραχηλεκτομή (κριτήρια ConCerv).","Cone or simple trachelectomy (ConCerv criteria)."]],["IB1 (≤ 2 cm)","yes",["Κωνοειδής ή απλή τραχηλεκτομή (κριτήρια ConCerv).","Cone or simple trachelectomy (ConCerv criteria)."]],[["IB2 (2 έως 4 cm)","IB2 (2 to 4 cm)"],"sel",["Κοιλιακή ριζική τραχηλεκτομή. NACT + τραχηλεκτομή: αδύναμα δεδομένα.","Abdominal radical trachelectomy. NACT + trachelectomy: weak evidence."]],[["IB3 ή ανώτερο","IB3 or higher"],"no",["Πέρα από το ανώτατο στάδιο της αφίσας (IB2).","Beyond the highest stage on the poster (IB2)."]]]},
+ {id:"em",ca:["Ενδομήτριο","Endometrium"],lv:"early",b:["IA χωρίς διήθηση μυομητρίου","IA without myometrial invasion"],
+  c:["Ενδομητριοειδές **χαμηλού βαθμού**, MRI χωρίς διήθηση ή εξωμητρική νόσο, όχι p53abn","**Low-grade** endometrioid, MRI with no invasion or extrauterine disease, not p53abn"],
+  t:["Υστεροσκοπική εκτομή + **προγεσταγόνο** (MPA, μεγεστρόλη, LNG-IUS)","Hysteroscopic resection + **progestogen** (MPA, megestrol, LNG-IUS)"],g:["83"],
+  st:[[["IA χωρίς διήθηση μυομητρίου","IA without myometrial invasion"],"yes",["Υστεροσκοπική εκτομή + προγεσταγόνο (MPA, μεγεστρόλη, LNG-IUS).","Hysteroscopic resection + progestogen (MPA, megestrol, LNG-IUS)."]],[["Διήθηση μυομητρίου ή ανώτερο στάδιο","Myometrial invasion or higher stage"],"no",["Πέρα από το όριο της αφίσας.","Beyond the poster's limit."]]]},
+ {id:"ovl",ca:["Επιθηλιακός ωοθήκης","Epithelial ovarian"],sub:["χαμηλού βαθμού, clear cell, mucinous expansile","low grade, clear cell, mucinous expansile"],lv:"early",b:["IA, IC1","IA, IC1"],b2:["IC2: επιλεγμένες · IC3: όχι","IC2: selected · IC3: no"],
+  c:["**Πλήρης χειρουργική σταδιοποίηση**","**Complete surgical staging**"],t:["Ετερόπλευρη σαλπιγγο-ωοθηκεκτομή, διατήρηση μήτρας και άλλης ωοθήκης","Unilateral salpingo-oophorectomy, preserving the uterus and the other ovary"],g:["40","86"],
+  st:[["IA","yes",["Ετερόπλευρη σαλπιγγο-ωοθηκεκτομή μετά από πλήρη σταδιοποίηση.","Unilateral salpingo-oophorectomy after complete staging."]],["IB","nc",["Η αφίσα δεν αναφέρει το IB· δείτε τον πλήρη πίνακα της ESGO.","The poster does not cover IB; see the full ESGO table."]],["IC1","yes",["Ετερόπλευρη σαλπιγγο-ωοθηκεκτομή μετά από πλήρη σταδιοποίηση.","Unilateral salpingo-oophorectomy after complete staging."]],["IC2","sel",""],["IC3","no",""],[["II έως IV","II to IV"],"no",BEY]]},
+ {id:"ovh",ca:["Επιθηλιακός ωοθήκης","Epithelial ovarian"],sub:["υψηλού βαθμού","high grade"],lv:"early",b:["Μόνο IA","IA only"],b2:["Με προσοχή *","With caution *"],
+  c:["Πλήρης χειρουργική σταδιοποίηση","Complete surgical staging"],t:["Όπως παραπάνω · IB και II έως IV: **όχι**","As above · IB and II to IV: **no**"],g:["40"],
+  st:[["IA","care",["Ετερόπλευρη σαλπιγγο-ωοθηκεκτομή μετά από πλήρη σταδιοποίηση. * Ελέγξτε τη γραμμή στον πλήρη πίνακα της ESGO.","Unilateral salpingo-oophorectomy after complete staging. * Check this row against the full ESGO table."]],[["IB ή IC","IB or IC"],"no",["Η αφίσα επιτρέπει μόνο το IA.","The poster allows IA only."]],[["II έως IV","II to IV"],"no",""]]},
+ {id:"gc",ca:["Βλαστοκυτταρικοί ωοθήκης","Ovarian germ cell"],lv:"all",b:["Όλα τα στάδια","All stages"],c:["Χημειοευαίσθητοι όγκοι","Chemosensitive tumours"],t:["Ετερόπλευρη σαλπιγγο-ωοθηκεκτομή ± χημειοθεραπεία","Unilateral salpingo-oophorectomy ± chemotherapy"],g:["40"],
+  st:[[["Οποιοδήποτε στάδιο","Any stage"],"yes",["Ετερόπλευρη σαλπιγγο-ωοθηκεκτομή ± χημειοθεραπεία.","Unilateral salpingo-oophorectomy ± chemotherapy."]]]},
+ {id:"grc",ca:["Κοκκιοκυτταρικός","Granulosa cell"],lv:"early",b:["IA, IC1","IA, IC1"],b2:["IC2, IC3: επιλεγμένες","IC2, IC3: selected"],c:"",t:["Ετερόπλευρη σαλπιγγο-ωοθηκεκτομή · πιθανή **υστερεκτομή μετά την ολοκλήρωση της τεκνοποίησης**","Unilateral salpingo-oophorectomy · possible **hysterectomy once childbearing is complete**"],g:["40"],
+  st:[["IA","yes",["Ετερόπλευρη σαλπιγγο-ωοθηκεκτομή· πιθανή υστερεκτομή μετά την ολοκλήρωση της τεκνοποίησης.","Unilateral salpingo-oophorectomy; possible hysterectomy once childbearing is complete."]],["IB","nc",["Η αφίσα δεν αναφέρει το IB.","The poster does not cover IB."]],["IC1","yes",["Ετερόπλευρη σαλπιγγο-ωοθηκεκτομή· πιθανή υστερεκτομή μετά την ολοκλήρωση της τεκνοποίησης.","Unilateral salpingo-oophorectomy; possible hysterectomy once childbearing is complete."]],["IC2","sel",""],["IC3","sel",""],[["II έως IV","II to IV"],"no",BEY]]},
+ {id:"bl",ca:["Borderline ωοθήκης","Borderline ovarian"],lv:"all",b:["Όλα τα στάδια","All stages"],c:["**Μη διηθητικές εμφυτεύσεις**, πλήρης εκτομή","**Non-invasive implants**, complete resection"],t:["Κυστεκτομή ή ετερόπλευρη σαλπιγγο-ωοθηκεκτομή · με κυστεκτομή υποτροπή έως 30%, χωρίς επίδραση στην επιβίωση","Cystectomy or unilateral salpingo-oophorectomy · cystectomy carries up to 30% recurrence, with no effect on survival"],g:["86"],
+  st:[[["Οποιοδήποτε στάδιο, μη διηθητικές εμφυτεύσεις","Any stage, non-invasive implants"],"yes",["Κυστεκτομή ή ετερόπλευρη σαλπιγγο-ωοθηκεκτομή· με κυστεκτομή υποτροπή έως 30%, χωρίς επίδραση στην επιβίωση.","Cystectomy or unilateral salpingo-oophorectomy; cystectomy carries up to 30% recurrence, with no effect on survival."]],[["Διηθητικές εμφυτεύσεις","Invasive implants"],"nc",["Η προϋπόθεση της αφίσας είναι μη διηθητικές εμφυτεύσεις.","The poster's prerequisite is non-invasive implants."]]]},
+ {id:"us",ca:["Σάρκωμα μήτρας","Uterine sarcoma"],lv:"no",b:["Όχι","No"],c:"",t:["**Ολική υστερεκτομή** · στο LG-ESS κάτω των 35 μπορεί να εξεταστεί κατά περίπτωση η διατήρηση των ωοθηκών","**Total hysterectomy** · in LG-ESS under 35, ovarian preservation may be considered case by case"],g:[],
+  st:[[["Οποιοδήποτε στάδιο","Any stage"],"no",["Ολική υστερεκτομή. Στο LG-ESS κάτω των 35 μπορεί να εξεταστεί κατά περίπτωση η διατήρηση των ωοθηκών.","Total hysterectomy. In LG-ESS under 35, ovarian preservation may be considered case by case."]]]},
+ {id:"gtn",ca:["GTN","GTN"],lv:"all",b:["Όλα τα στάδια","All stages"],c:"",t:["Χημειοθεραπεία, η μήτρα διατηρείται","Chemotherapy, the uterus is preserved"],g:[],
+  st:[[["Οποιοδήποτε στάδιο","Any stage"],"yes",["Χημειοθεραπεία, η μήτρα διατηρείται.","Chemotherapy, the uterus is preserved."]]]},
+ {id:"vu",ca:["Αιδοίο","Vulva"],lv:"nout",b:["Πρώιμα στάδια","Early stages"],c:["Χωρίς ακτινοθεραπεία πυέλου","No pelvic radiotherapy"],t:["Η χειρουργική δεν αγγίζει μήτρα και ωοθήκες","Surgery does not involve the uterus or ovaries"],g:["82"],
+  st:[[["Πρώιμο, χωρίς ακτινοθεραπεία πυέλου","Early, no pelvic radiotherapy"],"nout",["Η χειρουργική δεν αγγίζει μήτρα και ωοθήκες.","Surgery does not involve the uterus or ovaries."]],[["Με ανάγκη ακτινοθεραπείας πυέλου","Pelvic radiotherapy needed"],"nc",["Η αφίσα καλύπτει μόνο πρώιμα στάδια χωρίς ακτινοθεραπεία πυέλου.","The poster covers only early stages without pelvic radiotherapy."]]]},
+ {id:"va",ca:["Κόλπος","Vagina"],lv:"nout",b:["Σπάνια","Rarely"],c:"",t:["**Μετάθεση ωοθηκών** πριν την ακτινοθεραπεία, κρυοσυντήρηση","**Ovarian transposition** before radiotherapy, cryopreservation"],g:[],
+  st:[[["Οποιοδήποτε στάδιο","Any stage"],"rare",["Μετάθεση ωοθηκών πριν την ακτινοθεραπεία, κρυοσυντήρηση.","Ovarian transposition before radiotherapy, cryopreservation."]]]}
+];
+const STM={clin:[["Κλινική","Clinical"],"warn"],surg:[["Χειρουργική-παθολογοανατομική","Surgical-pathological"],"rx"],score:[["Κλινική + προγνωστικό score","Clinical + prognostic score"],"pur"]};
+const STG=[
+ {id:"cx",ca:["Τράχηλος","Cervix"],y:"2018",m:"clin",ms:["+ επιτρέπονται απεικόνιση και παθολογοανατομική","+ imaging and pathology allowed"],t:["MRI, CT, PET-CT και παθολογοανατομική μπορούν να τροποποιήσουν το στάδιο. Λεμφαδένες = **IIIC1** (πυελικοί) / **IIIC2** (παρααορτικοί), με σήμανση **«r»** (απεικόνιση) ή **«p»** (παθολογοανατομική). Σε αμφιβολία επιλέγεται το **χαμηλότερο** στάδιο.","MRI, CT, PET-CT and pathology may modify the stage. Nodes = **IIIC1** (pelvic) / **IIIC2** (para-aortic), annotated **\"r\"** (imaging) or **\"p\"** (pathology). In doubt, assign the **lower** stage."],g:["39"]},
+ {id:"va",ca:["Κόλπος","Vagina"],y:"FIGO",m:"clin",t:["Η «ξεχασμένη» εξαίρεση: παραμένει κλινική. Η απεικόνιση χρησιμοποιείται μόνο για τον σχεδιασμό της θεραπείας.","The forgotten exception: still clinical. Imaging used for treatment planning only."],g:[]},
+ {id:"em",ca:["Ενδομήτριο","Endometrium"],y:"2023",m:"surg",t:["Υστερεκτομή + αμφοτερόπλευρη σαλπιγγο-ωοθηκεκτομή + εκτίμηση λεμφαδένων (συχνά λεμφαδένας φρουρός). Ιστολογικός τύπος, **LVSI** και προαιρετικά η **μοριακή κατάταξη** τροποποιούν το στάδιο: το **POLE** κατεβάζει, το **p53-abnormal** ανεβάζει.","Hysterectomy + BSO + nodal assessment (often sentinel node). Histotype, **LVSI** and optional **molecular class** modify stage: **POLE** downstages, **p53-abnormal** upstages."],g:["83"]},
+ {id:"us",ca:["Σάρκωμα μήτρας","Uterine sarcoma"],sub:["LMS, ESS","LMS, ESS"],y:"2009",m:"surg",t:["Στάδιο I ανά μέγεθος: **IA ≤ 5 cm, IB > 5 cm**.","Stage I by size: **IA ≤ 5 cm, IB > 5 cm**."],g:[]},
+ {id:"as",ca:["Αδενοσάρκωμα","Adenosarcoma"],y:"2009",m:"surg",t:["Στάδιο I ανά διήθηση μυομητρίου: **IA** καμία, **IB ≤ ½**, **IC > ½**.","Stage I by myometrial invasion: **IA** none, **IB ≤ ½**, **IC > ½**."],g:[]},
+ {id:"cs",ca:["Καρκινοσάρκωμα","Carcinosarcoma"],y:"2023",ys:["ενδομητρίου","endometrial"],m:"surg",t:["Σταδιοποιείται και αντιμετωπίζεται ως **καρκίνωμα ενδομητρίου**.","Staged and treated as **endometrial carcinoma**."],g:["83"]},
+ {id:"ov",ca:["Ωοθήκη, σάλπιγγα, περιτόναιο","Ovary, tube, peritoneum"],y:"2014",m:"surg",t:["Ενιαίο σύστημα. Εκπλύσεις, ολική υστερεκτομή με αμφοτερόπλευρη σαλπιγγο-ωοθηκεκτομή, επιπλεκτομή, βιοψίες περιτοναίου, πυελικοί και παρααορτικοί λεμφαδένες σε φαινομενικά πρώιμη νόσο. Θετική κυτταρολογία πλευριτικού υγρού = **IVA**.","One shared system. Washings, TAH/BSO, omentectomy, peritoneal biopsies, pelvic and para-aortic nodes in apparent early disease. Positive pleural cytology = **IVA**."],g:["40"]},
+ {id:"vu",ca:["Αιδοίο","Vulva"],y:"2021",m:"surg",t:["Μέγεθος, **βάθος διήθησης**, βουβωνικοί λεμφαδένες (αριθμός, μέγεθος, **εξωκαψική επέκταση**). Η απεικόνιση μπορεί να χρησιμοποιηθεί για τους λεμφαδένες.","Size, **depth of invasion**, groin nodes (number, size, **extracapsular spread**). Imaging may be used for nodes."],g:["82"]},
+ {id:"gtn",ca:["GTN","GTN"],y:"2000",m:"score",t:["hCG, ακτινογραφία θώρακα (CT αν είναι αρνητική), Doppler υπερηχογράφημα πυέλου, MRI εγκεφάλου / CT κοιλίας αν ενδείκνυται. Γράφεται ως **«III:4»**. Score **≤ 6 χαμηλός κίνδυνος**, **≥ 7 υψηλός κίνδυνος**.","hCG, chest X-ray (CT if negative), pelvic Doppler US, brain MRI / abdominal CT if indicated. Written as **\"III:4\"**. Score **≤ 6 low risk**, **≥ 7 high risk**."],g:[]}
+];
+/* FIGO/WHO 2000 προγνωστικό score GTN */
+const GTW=[["a",["Ηλικία","Age"],[[0,"< 40"],[1,"≥ 40"]]],["p",["Προηγούμενη κύηση","Antecedent pregnancy"],[[0,["Μύλη","Mole"]],[1,["Αποβολή","Abortion"]],[2,["Τελειόμηνη","Term"]]]],["i",["Μήνες από την κύηση","Months since pregnancy"],[[0,"< 4"],[1,"4–6"],[2,"7–12"],[4,"> 12"]]],["h",["hCG πριν τη θεραπεία (IU/L)","Pretreatment hCG (IU/L)"],[[0,"< 10³"],[1,"10³ – < 10⁴"],[2,"10⁴ – < 10⁵"],[4,"≥ 10⁵"]]],["s",["Μέγιστο μέγεθος όγκου (μαζί με τη μήτρα)","Largest tumour size (including uterus)"],[[0,"< 3 cm"],[1,"3–4 cm"],[2,"≥ 5 cm"]]],["m",["Θέση μεταστάσεων","Site of metastases"],[[0,["Καμία / πνεύμονας","None / lung"]],[1,["Σπλήνας, νεφρός","Spleen, kidney"]],[2,["Γαστρεντερικό","Gastrointestinal"]],[4,["Ήπαρ, εγκέφαλος","Liver, brain"]]]],["n",["Αριθμός μεταστάσεων","Number of metastases"],[[0,"0"],[1,"1–4"],[2,"5–8"],[4,"> 8"]]],["c",["Προηγούμενη αποτυχημένη χημειοθεραπεία","Previous failed chemotherapy"],[[0,["Καμία","None"]],[2,["Μονοθεραπεία","Single drug"]],[4,["≥ 2 φάρμακα","≥ 2 drugs"]]]]];
+const GTS=[["I",["I · μόνο μήτρα","I · uterus only"]],["II",["II · έξω από τη μήτρα, εντός γεννητικού συστήματος","II · outside uterus, within genital structures"]],["III",["III · πνεύμονες","III · lungs"]],["IV",["IV · άλλες απομακρυσμένες","IV · other distant sites"]]];
+const kc=k=>"k-"+k;
+const gLinks=g=>g.filter(n=>byN[n]).map(n=>`<a data-go="g-${slug(n)}">Νο ${n}: ${esc(byN[n].t)} →</a>`).join("<br>");
+function fpRes(){const r=FP.find(x=>x.id===ONC.fc)||FP[0];const s=r.st[Math.min(ONC.fs,r.st.length-1)];const v=FPV[s[1]];
+  return `<div class="ov ${kc(v[1])}"><div class="big">${L(v[0])}</div><p><b>${esc(L(r.ca))}${r.sub?" ("+esc(L(r.sub))+")":""}, ${esc(L(s[0]))}.</b> ${esc(L(s[2]))}</p>${r.c?`<p><b>${L(OT.cond)}:</b> ${obb(r.c)}</p>`:""}${s[1]==="no"||s[1]==="nc"?"":`<p><b>${L(OT.txs)}:</b> ${obb(r.t)}</p>`}${r.g.length?`<p class="ogl"><span>${L(OT.rel)}</span><br>${gLinks(r.g)}</p>`:""}</div>`}
+function fpStages(){const r=FP.find(x=>x.id===ONC.fc)||FP[0];return `<div class="seg">${r.st.map((s,i)=>`<button data-ofs="${i}" class="${i===ONC.fs?"on":""}">${esc(L(s[0]))}</button>`).join("")}</div>`}
+function fpSel(){return FP.map(x=>`<option value="${x.id}"${x.id===ONC.fc?" selected":""}>${esc(L(x.ca))}${x.sub?" ("+esc(L(x.sub))+")":""}</option>`).join("")}
+function fpTable(){const rows=FP.filter(r=>!ONC.ff||r.lv===ONC.ff);
+  return `<div class="ochips">${Object.entries(FPL).map(([k,[l,c]])=>`<button class="ochip ${kc(c)}${ONC.ff===k?" on":""}" data-off="${k}"><i></i>${L(l)}</button>`).join("")}${ONC.ff?`<button class="ochip k-mut" data-off=""><i></i>${L(OT.all)}</button>`:""}</div>
+  <div class="ohd"><span>${L(OT.ca)}</span><span>${L(OT.upto)}</span><span>${L(OT.cond)}</span><span>${L(OT.tx)}</span></div>
+  <div class="otab">${rows.map(r=>`<button class="orow ${kc(FPL[r.lv][1])}${r.id===ONC.fc?" on":""}" data-ofr="${r.id}"><span><b class="nm">${esc(L(r.ca))}</b>${r.sub?`<small>${esc(L(r.sub))}</small>`:""}</span><span><span class="pill">${esc(L(r.b))}</span>${r.b2?`<small>${esc(L(r.b2))}</small>`:""}</span><span>${r.c?obb(r.c):`<small class="ohm">${L(OT.nocond)}</small>`}</span><span>${obb(r.t)}</span></button>`).join("")}</div>`}
+function stTable(){const rows=STG.filter(r=>!ONC.sf||r.m===ONC.sf);
+  return `<div class="ochips">${Object.entries(STM).map(([k,[l,c]])=>`<button class="ochip ${kc(c)}${ONC.sf===k?" on":""}" data-osf="${k}"><i></i>${L(l)}</button>`).join("")}${ONC.sf?`<button class="ochip k-mut" data-osf=""><i></i>${L(OT.all)}</button>`:""}</div>
+  <div class="ohd st"><span>${L(OT.ca)}</span><span>FIGO</span><span>${L(OT.method)}</span><span>${L(OT.kp)}</span></div>
+  <div class="otab">${rows.map(r=>`<div class="orow st ${kc(STM[r.m][1])}"><span><b class="nm">${esc(L(r.ca))}</b>${r.sub?`<small>${esc(L(r.sub))}</small>`:""}</span><span><b>${r.y}</b>${r.ys?`<small>${L(r.ys)}</small>`:""}</span><span><span class="pill">${L(STM[r.m][0])}</span>${r.ms?`<small>${esc(L(r.ms))}</small>`:""}</span><span>${obb(r.t)}${r.g.length?`<small>${r.g.filter(n=>byN[n]).map(n=>`<a data-go="g-${slug(n)}">${L(OT.relS)} ${n} →</a>`).join(" · ")}</small>`:""}</span></div>`).join("")}</div>`}
+function quizHTML(){
+  if(ONC.q<0)return `<p class="d">${L(OT.qD)}</p><button class="btn pri" data-oqn>${L(OT.qGo)}</button>`;
+  const r=STG[ONC.q];const a=ONC.qa;
+  return `<div class="oqh"><span>${L(OT.qQ)} ${ONC.qn}</span><span>${L(OT.qS)}: <b>${ONC.qok}</b> / ${ONC.qn-(a?0:1)}</span></div>
+  <div class="oqc">${esc(L(r.ca))}${r.sub?` <small>(${esc(L(r.sub))})</small>`:""}</div>
+  <div class="seg">${Object.entries(STM).map(([k,[l]])=>`<button data-oq="${k}" class="${a?(k===r.m?"ok":k===a?"bad":""):""}"${a?" disabled":""}>${L(l)}</button>`).join("")}</div>
+  ${a?`<div class="ov ${kc(a===r.m?"ok":"bad")}"><div class="big">${L(a===r.m?OT.qOk:OT.qNo)}</div><p><b>${esc(L(r.ca))}: ${L(STM[r.m][0])}, FIGO ${r.y}.</b> ${obb(r.t)}</p></div><p style="margin:12px 0 0"><button class="btn pri" data-oqn>${L(OT.qN)}</button></p>`:""}`}
+function gtnHTML(){const w=ONC.w;const sc=Object.values(w).reduce((a,b)=>a+b,0);const hi=sc>=7;
+  return `<label class="oc-lab">${L(OT.gSt)}</label><div class="seg">${GTS.map(([v,l])=>`<button data-ows="${v}" class="${ONC.ws===v?"on":""}">${L(l)}</button>`).join("")}</div>
+  ${GTW.map(([k,l,o])=>`<label class="oc-lab">${L(l)}</label><div class="seg">${o.map(([v,t])=>`<button data-ow="${k}" data-v="${v}" class="${w[k]===v?"on":""}">${L(t)}</button>`).join("")}</div>`).join("")}
+  <div class="ov ${kc(hi?"bad":"ok")}"><div class="big">${ONC.ws}:${sc} · ${L(hi?OT.gHi:OT.gLo)}</div><p>Score ${sc} (${hi?"≥ 7":"≤ 6"}). ${L(OT.gW)}</p></div>
+  <p class="osrc">${L(OT.gSrc)}</p>`}
+function oncInner(){const en=ONC.lang==="en";
+  return `<div class="onc-top"><h2 class="onc-h">${L(OT.h)}</h2><div class="olang" role="group" aria-label="Γλώσσα / Language"><button data-olang="el" class="${en?"":"on"}">ΕΛ</button><button data-olang="en" class="${en?"on":""}">EN</button></div></div>
+  <p class="onc-sub">${L(OT.sub)}</p>
+  <div class="onc-card" id="onc-fp"><h3>${L(OT.fpT)}</h3><p class="d">${L(OT.fpD)}</p>
+   <div class="ogrid2"><div><label class="oc-lab">${L(OT.ca)}</label><select class="oc-sel" data-oc="fc">${fpSel()}</select>
+   <label class="oc-lab">${L(OT.stage)}</label><div id="onc-fs">${fpStages()}</div></div><div id="onc-fr">${fpRes()}</div></div>
+   <div id="onc-ft" style="margin-top:22px">${fpTable()}</div>
+   <div class="orule">${L(OT.rule)}</div>
+   <p class="osrc">${L(OT.fpSrc)} <a href="afisa-diatirisi-gonimotitas.pdf" target="_blank" rel="noopener">${L(OT.pdfGr)}</a></p></div>
+  <div class="onc-card" id="onc-st"><h3>${L(OT.stT)}</h3><p class="d">${L(OT.stD)}</p>
+   <div id="onc-stt">${stTable()}</div>
+   <div class="orule">${L(OT.stRule)}</div>
+   <p class="osrc">${L(OT.stSrc)} <a href="afisa-stadiopoiisi.pdf" target="_blank" rel="noopener">${L(OT.pdfEn)}</a></p></div>
+  <div class="ogrid"><div class="onc-card"><h3>${L(OT.qT)}</h3><div id="onc-q">${quizHTML()}</div></div>
+   <div class="onc-card"><h3>${L(OT.gT)}</h3><p class="d">${L(OT.gD)}</p><div id="onc-g">${gtnHTML()}</div></div></div>`}
+function oncUp(p){const m={fs:["#onc-fs",fpStages],fr:["#onc-fr",fpRes],ft:["#onc-ft",fpTable],st:["#onc-stt",stTable],q:["#onc-q",quizHTML],g:["#onc-g",gtnHTML],all:["#onc",oncInner]};p.forEach(k=>{const el=$(m[k][0]);if(el)el.innerHTML=m[k][1]()})}
+document.addEventListener("click",e=>{const t=e.target.closest("[data-ofs],[data-off],[data-ofr],[data-osf],[data-oq],[data-oqn],[data-ow],[data-ows],[data-olang]");if(!t||!t.closest("#onc"))return;const d=t.dataset;
+  if(d.olang!=null){ONC.lang=d.olang;store.set("mg-onclang",ONC.lang);oncUp(["all"]);const o=$("#onc");if(o)o.setAttribute("lang",ONC.lang)}
+  else if(d.ofs!=null){ONC.fs=+d.ofs;oncUp(["fs","fr"])}
+  else if(d.off!=null){ONC.ff=ONC.ff===d.off?"":d.off;oncUp(["ft"])}
+  else if(d.ofr!=null){ONC.fc=d.ofr;ONC.fs=0;const s=$("[data-oc=fc]");if(s)s.value=d.ofr;oncUp(["fs","fr","ft"]);const c=$("#onc-fp");if(c&&c.getBoundingClientRect().top<0)c.scrollIntoView({behavior:"smooth",block:"start"})}
+  else if(d.osf!=null){ONC.sf=ONC.sf===d.osf?"":d.osf;oncUp(["st"])}
+  else if(d.oq!=null){if(ONC.qa)return;ONC.qa=d.oq;if(d.oq===STG[ONC.q].m)ONC.qok++;oncUp(["q"])}
+  else if(d.oqn!=null){let n;do{n=Math.floor(Math.random()*STG.length)}while(STG.length>1&&n===ONC.q);ONC.q=n;ONC.qa=null;ONC.qn++;oncUp(["q"])}
+  else if(d.ows!=null){ONC.ws=d.ows;oncUp(["g"])}
+  else if(d.ow!=null){ONC.w[d.ow]=+d.v;oncUp(["g"])}
+});
+document.addEventListener("change",e=>{if(e.target.dataset.oc==="fc"){ONC.fc=e.target.value;ONC.fs=0;oncUp(["fs","fr","ft"])}});
+return {ONC,oncInner};
+})();
 function vTools(){
   const b=calc.b,q=calc.q;
   return `<h1 style="margin:6px 0 4px;font-size:26px">Εργαλεία</h1><p style="margin:0 0 16px;color:var(--muted)">Γρήγοροι υπολογισμοί με σύνδεση στην αντίστοιχη οδηγία.</p>
@@ -2263,7 +2445,8 @@ function vTools(){
     <label>Επεισόδια αναγούλας</label>${seg("q.r",[[1,"0"],[2,"1–2"],[3,"3–4"],[4,"5–6"],[5,"≥ 7"]],q.r)}
     <div id="r-q">${puqeRes()}</div></div>
   </div>
-  <p class="verify">${svg("info",16)}<span>Βοηθητικοί υπολογισμοί· η ηλικία κύησης επιβεβαιώνεται με το CRL του 1ου τριμήνου (Νο 70).</span></p>`;
+  <p class="verify">${svg("info",16)}<span>Βοηθητικοί υπολογισμοί· η ηλικία κύησης επιβεβαιώνεται με το CRL του 1ου τριμήνου (Νο 70).</span></p>
+  <div id="onc" lang="${ONC.lang}">${oncInner()}</div>`;
 }
 document.addEventListener("input",e=>{const k=e.target.dataset.c;if(!k)return;calc[k]=e.target.value;if(k==="lmp"&&e.target.value){calc.edd="";const o=document.querySelector('[data-c=edd]');if(o)o.value=""}if(k==="edd"&&e.target.value){calc.lmp="";const o=document.querySelector('[data-c=lmp]');if(o)o.value=""}store.set("mg-calc",calc);$("#r-ga").innerHTML=gaRes()});
 /* ---------- Ask ---------- */
