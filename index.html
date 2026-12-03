@@ -1003,7 +1003,7 @@ a.card.lk{transition:border-color .15s;cursor:pointer}a.card.lk:hover{border-col
 .oc-sel{width:100%;padding:11px 12px;font:inherit;border:1px solid var(--line);border-radius:11px;background:var(--surface2);color:var(--ink)}
 .ogrid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:20px;align-items:start}
 .ogrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
-.k-ok{--k:var(--ok);--ks:var(--oksoft)}.k-rx{--k:var(--oblu);--ks:var(--oblusoft)}.k-pur{--k:var(--pur);--ks:var(--pursoft)}.k-bad{--k:var(--bad);--ks:var(--badsoft)}.k-warn{--k:var(--warn);--ks:var(--warnsoft)}.k-mut{--k:var(--muted);--ks:var(--surface2)}
+.k-ok{--k:var(--ok);--ks:var(--oksoft)}.k-rx{--k:var(--oblu);--ks:var(--oblusoft)}.k-pur{--k:var(--pur);--ks:var(--pursoft)}.k-bad{--k:var(--bad);--ks:var(--badsoft)}.k-warn{--k:var(--warn);--ks:var(--warnsoft)}.k-oblu{--k:var(--oblu);--ks:var(--oblusoft)}.k-mut{--k:var(--muted);--ks:var(--surface2)}
 .ov{margin-top:12px;border-radius:14px;padding:14px 16px;background:var(--ks);border-left:4px solid var(--k)}
 .ov .big{font-size:19px;font-weight:700;line-height:1.25;color:var(--k)}
 .ov p{margin:7px 0 0;font-size:14px}
@@ -1042,6 +1042,22 @@ button.orow:hover{background:var(--surface2)}
 .olang button{border:0;background:none;font:inherit;font-size:13.5px;font-weight:700;padding:6px 13px;border-radius:8px;color:var(--muted);cursor:pointer}
 .olang button.on{background:var(--acc);color:#fff}
 [data-theme="dark"] .olang button.on{color:#1a0f16}
+.ohd.sr,.orow.sr{grid-template-columns:1.35fr 1.25fr 1.7fr .9fr}
+.orow.sr{cursor:pointer}
+.orow.sr:hover{background:var(--surface2)}
+.orow.sr.on{background:var(--ks)}
+.srx{grid-column:1/-1;border-top:1px dashed var(--line);padding-top:8px;font-size:14px}
+.srx p{margin:4px 0}
+.srh{color:var(--k)}
+.srclue{border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--surface2);margin:6px 0 12px;font-size:16px;font-weight:500}
+.srclue .pill{margin-bottom:8px}
+.srop{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.srop button{border:1px solid var(--line);background:var(--surface2);border-radius:10px;padding:11px 10px;cursor:pointer;font:inherit;font-size:14px;font-weight:500;color:var(--ink);text-align:left}
+.srop button:hover:not(:disabled){border-color:var(--acc)}
+.srop button:disabled{cursor:default}
+.srop button.ok{background:var(--oksoft);border-color:var(--ok);color:var(--ok);font-weight:700}
+.srop button.bad{background:var(--badsoft);border-color:var(--bad);color:var(--bad)}
+@media (max-width:760px){.orow.sr{grid-template-columns:1fr}.srop{grid-template-columns:1fr}.orow.sr>span[data-l]::before{content:attr(data-l);display:block;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:600;margin-top:4px}}
 </style>
 </head>
 <body>
@@ -2127,7 +2143,7 @@ function vHome(){
   const C=[["odigies","Κατευθυντήριες οδηγίες",`${CUR.length} οδηγίες ΕΜΓΕ με σύνοψη συστάσεων, σταδιοποίηση και σύνδεσμο στο επίσημο PDF.`],
     ["algorithmoi","Αλγόριθμοι",`${F.length} αλγόριθμοι βήμα-βήμα για επείγοντα και συχνά κλινικά σενάρια.`],
     ["doseis","Φάρμακα και δοσολογίες",`${DRALL.length} δοσολογίες από τις επίσημες οδηγίες, με τα ελληνικά σκευάσματα. Αναζήτηση και με εμπορική ονομασία.`],
-    ["ergaleia","Εργαλεία","Υπολογιστές ηλικίας κύησης, Bishop, διατήρηση γονιμότητας και σταδιοποίηση στην ογκολογία."],
+    ["ergaleia","Εργαλεία","Υπολογιστές ηλικίας κύησης, Bishop, διατήρηση γονιμότητας, σταδιοποίηση και σαρκώματα μήτρας."],
     ["rotiste","Ρωτήστε","Γράψτε ή πείτε μια κλινική ερώτηση· απάντηση μόνο από τις οδηγίες ΕΜΓΕ."]];
   return `<div class="hm">
   <h1>Οδηγίες ΕΜΓΕ</h1>
@@ -2407,7 +2423,8 @@ function oncInner(){const en=ONC.lang==="en";
    <div class="orule">${L(OT.stRule)}</div>
    <p class="osrc">${L(OT.stSrc)} <a href="afisa-stadiopoiisi.pdf" target="_blank" rel="noopener">${L(OT.pdfEn)}</a></p></div>
   <div class="ogrid"><div class="onc-card"><h3>${L(OT.qT)}</h3><div id="onc-q">${quizHTML()}</div></div>
-   <div class="onc-card"><h3>${L(OT.gT)}</h3><p class="d">${L(OT.gD)}</p><div id="onc-g">${gtnHTML()}</div></div></div>`}
+   <div class="onc-card"><h3>${L(OT.gT)}</h3><p class="d">${L(OT.gD)}</p><div id="onc-g">${gtnHTML()}</div></div></div>
+  ${srCard()}`}
 function oncUp(p){const m={fs:["#onc-fs",fpStages],fr:["#onc-fr",fpRes],ft:["#onc-ft",fpTable],st:["#onc-stt",stTable],q:["#onc-q",quizHTML],g:["#onc-g",gtnHTML],all:["#onc",oncInner]};p.forEach(k=>{const el=$(m[k][0]);if(el)el.innerHTML=m[k][1]()})}
 document.addEventListener("click",e=>{const t=e.target.closest("[data-ofs],[data-off],[data-ofr],[data-osf],[data-oq],[data-oqn],[data-ow],[data-ows],[data-olang]");if(!t||!t.closest("#onc"))return;const d=t.dataset;
   if(d.olang!=null){ONC.lang=d.olang;store.set("mg-onclang",ONC.lang);oncUp(["all"]);const o=$("#onc");if(o)o.setAttribute("lang",ONC.lang)}
@@ -2421,6 +2438,132 @@ document.addEventListener("click",e=>{const t=e.target.closest("[data-ofs],[data
   else if(d.ow!=null){ONC.w[d.ow]=+d.v;oncUp(["g"])}
 });
 document.addEventListener("change",e=>{if(e.target.dataset.oc==="fc"){ONC.fc=e.target.value;ONC.fs=0;oncUp(["fs","fr","ft"])}});
+/* --- Σαρκώματα και σπάνιοι κακοήθεις όγκοι μήτρας (ESGO/EURACAN/GCIG 2024, WHO 2020) --- */
+const SRG={smooth:[["Λείες μυϊκές","Smooth muscle"],"bad"],stromal:[["Ενδομητρικού στρώματος","Endometrial stromal"],"oblu"],mixed:[["Μικτοί επιθηλιακοί-μεσεγχυματικοί","Mixed epithelial-mesenchymal"],"pur"],other:[["Άλλοι σπάνιοι","Other rare"],"warn"]};
+const SR=[
+ {id:"lms",g:"smooth",n:["Λειομυοσάρκωμα (LMS)","Leiomyosarcoma (LMS)"],
+  f:["Το συχνότερο σάρκωμα μήτρας· συνήθως περι- ή μετεμμηνοπαυσιακές","Most common uterine sarcoma; usually peri- or postmenopausal"],
+  d:["Ατρακτοκυτταρικό: ≥ 2 από 3: μέτρια-σοβαρή ατυπία, νέκρωση καρκινικών κυττάρων, ≥ 10 μιτώσεις/10 HPF. Χαμηλότερα όρια στον επιθηλιοειδή και μυξοειδή τύπο.","Spindle type: ≥ 2 of 3: moderate-severe atypia, tumour cell necrosis, ≥ 10 mitoses/10 HPF. Lower thresholds for epithelioid and myxoid variants."],
+  m:["Desmin, h-caldesmon, SMA +· συχνές αλλοιώσεις TP53, RB1, ATRX","Desmin, h-caldesmon, SMA +; TP53, RB1, ATRX alterations common"],
+  t:["Ολική υστερεκτομή en bloc, **χωρίς morcellation**· η ωοθηκεκτομή δεν είναι υποχρεωτική πριν την εμμηνόπαυση· όχι ρουτίνα λεμφαδενεκτομή ή επικουρική θεραπεία στο στάδιο I· προχωρημένο: χημειοθεραπεία με βάση τη δοξορουβικίνη","Total hysterectomy en bloc, **no morcellation**; oophorectomy not mandatory before menopause; no routine lymphadenectomy or adjuvant therapy in stage I; advanced: doxorubicin-based chemotherapy"],
+  p:["Κακή· υψηλή υποτροπή ακόμη και στο στάδιο I","Poor; high recurrence even in stage I"],
+  h:["Ατυπία, Νέκρωση, Μιτώσεις: 2 στα 3 → LMS","Atypia, Necrosis, Mitoses: any 2 of 3 → LMS"]},
+ {id:"stump",g:"smooth",n:["STUMP","STUMP"],sub:["όγκος λείων μυϊκών ινών αβέβαιου κακοήθους δυναμικού","smooth muscle tumour of uncertain malignant potential"],
+  f:["Δεν είναι κακοήθης, αλλά ανήκει στο ίδιο φάσμα","Not malignant, but on the same spectrum"],
+  d:["Ευρήματα που δεν πληρούν τα κριτήρια LMS (π.χ. μόνο ένα από ατυπία, νέκρωση, μιτώσεις)","Features short of LMS criteria (e.g. only one of atypia, necrosis, mitoses)"],
+  m:["Όπως στο λειομύωμα· χρήσιμος ο έλεγχος p16/p53 σε αμφίβολες περιπτώσεις","As in leiomyoma; p16/p53 can help in borderline cases"],
+  t:["Μυομεκτομή ή υστερεκτομή· μακροχρόνια παρακολούθηση","Myomectomy or hysterectomy; long-term follow-up"],
+  p:["Συνήθως καλή· μικρός κίνδυνος (και όψιμης) υποτροπής","Usually good; small risk of (late) recurrence"],
+  h:["«Stumped»: ανάμεσα σε λειομύωμα και LMS → παρακολούθηση","Stumped: between leiomyoma and LMS → follow up"]},
+ {id:"lgess",g:"stromal",n:["Χαμηλού βαθμού σάρκωμα ενδομητρικού στρώματος (LG-ESS)","Low-grade endometrial stromal sarcoma (LG-ESS)"],
+  f:["Νεότερες γυναίκες, συχνά προεμμηνοπαυσιακές","Younger women, often premenopausal"],
+  d:["Μοιάζει με στρώμα ενδομητρίου παραγωγικής φάσης· γλωσσοειδής διήθηση μυομητρίου και αγγείων («σκουληκοειδή» έμβολα)","Resembles proliferative-phase endometrial stroma; tongue-like myometrial and lymphovascular invasion (worm-like plugs)"],
+  m:["CD10, ER, PR +· σύντηξη **JAZF1-SUZ12** (συχνότερη)","CD10, ER, PR +; **JAZF1-SUZ12** fusion (most common)"],
+  t:["Ολική υστερεκτομή + αμφοτερόπλευρη σαλπιγγο-ωοθηκεκτομή· σε νέες γυναίκες κατά περίπτωση διατήρηση ωοθηκών· επικουρικά ή σε υποτροπή **ορμονοθεραπεία** (αναστολείς αρωματάσης, προγεσταγόνα)· αποφυγή οιστρογόνων και ταμοξιφαίνης","Total hysterectomy + BSO; ovarian preservation may be considered case by case in young women; adjuvant or recurrent disease: **endocrine therapy** (aromatase inhibitors, progestogens); avoid oestrogens and tamoxifen"],
+  p:["Αργή εξέλιξη· όψιμες υποτροπές (χρόνια μετά)","Indolent; late recurrences (years later)"],
+  h:["Η JAZz είναι αργή και αγαπά τις ορμόνες: JAZF1, αργή πορεία, ER/PR + → αντιορμονική θεραπεία","JAZz is slow and loves hormones: JAZF1, indolent, ER/PR + → anti-hormonal therapy"]},
+ {id:"hgess",g:"stromal",n:["Υψηλού βαθμού σάρκωμα ενδομητρικού στρώματος (HG-ESS)","High-grade endometrial stromal sarcoma (HG-ESS)"],
+  f:["Σπάνιο, επιθετικό","Rare, aggressive"],
+  d:["Στρογγυλοκυτταρικές περιοχές υψηλού βαθμού, συχνά με χαμηλού βαθμού συνιστώσα","High-grade round cell areas, often with a low-grade component"],
+  m:["**Cyclin D1** +, BCOR +· σύντηξη **YWHAE-NUTM2**, ZC3H7B-BCOR ή BCOR ITD","**Cyclin D1** +, BCOR +; **YWHAE-NUTM2**, ZC3H7B-BCOR fusion or BCOR ITD"],
+  t:["Ολική υστερεκτομή ± αμφοτερόπλευρη σαλπιγγο-ωοθηκεκτομή· προχωρημένο: χημειοθεραπεία (με βάση τη δοξορουβικίνη)","Total hysterectomy ± BSO; advanced: chemotherapy (doxorubicin-based)"],
+  p:["Ενδιάμεση, χειρότερη από LG-ESS","Intermediate, worse than LG-ESS"],
+  h:["Υψηλός βαθμός = υψηλή Cyclin D1 και BCOR· «WHY τόσο επιθετικό;» (YWHAE)","High grade = high Cyclin D1 and BCOR; \"WHY so aggressive?\" (YWHAE)"]},
+ {id:"uus",g:"stromal",n:["Αδιαφοροποίητο σάρκωμα μήτρας (UUS)","Undifferentiated uterine sarcoma (UUS)"],
+  f:["Μετεμμηνοπαυσιακές· πολύ σπάνιο","Postmenopausal; very rare"],
+  d:["Διάγνωση εξ αποκλεισμού: υψηλού βαθμού σάρκωμα χωρίς συγκεκριμένη γραμμή διαφοροποίησης","Diagnosis of exclusion: high-grade sarcoma with no specific line of differentiation"],
+  m:["Χωρίς ειδικούς δείκτες ή χαρακτηριστική σύντηξη","No specific markers or defining fusion"],
+  t:["Χειρουργική· χημειοθεραπεία σε προχωρημένη νόσο","Surgery; chemotherapy for advanced disease"],
+  p:["Πολύ κακή","Very poor"],
+  h:["U = Unknown: άγνωστη προέλευση, αποκλεισμός, κακή πρόγνωση","U = Unknown lineage, exclusion, ugly prognosis"]},
+ {id:"ads",g:"mixed",n:["Αδενοσάρκωμα","Adenosarcoma"],
+  f:["Κάθε ηλικία, συχνότερα μετεμμηνοπαυσιακές· πολυποειδής μάζα","Any age, more often postmenopausal; polypoid mass"],
+  d:["Διφασικό: καλοήθεις αδένες + χαμηλού βαθμού κακοήθες στρώμα· φυλλοειδής (phyllodes) αρχιτεκτονική, περιαδενική πύκνωση στρώματος. Σαρκωματώδης υπερανάπτυξη (> 25%) = χειρότερη πρόγνωση","Biphasic: benign glands + low-grade malignant stroma; leaf-like (phyllodes) architecture, periglandular stromal cuffing. Sarcomatous overgrowth (> 25%) = worse prognosis"],
+  m:["Στρώμα συχνά CD10, ER/PR +","Stroma often CD10, ER/PR +"],
+  t:["Ολική υστερεκτομή + αμφοτερόπλευρη σαλπιγγο-ωοθηκεκτομή· σταδιοποίηση FIGO 2009 ανά διήθηση μυομητρίου","Total hysterectomy + BSO; FIGO 2009 staging by myometrial invasion"],
+  p:["Συνήθως καλή· χειρότερη με σαρκωματώδη υπερανάπτυξη ή βαθιά διήθηση","Usually good; worse with sarcomatous overgrowth or deep invasion"],
+  h:["Καλοί αδένες, κακό στρώμα, σαν φύλλα (phyllodes)","Benign glands, bad stroma, leaf-like (phyllodes)"]},
+ {id:"cs",g:"mixed",n:["Καρκινοσάρκωμα","Carcinosarcoma"],
+  f:["Μετεμμηνοπαυσιακές","Postmenopausal"],
+  d:["Διφασικό: υψηλού βαθμού καρκίνωμα + σάρκωμα· θεωρείται μεταπλαστικό καρκίνωμα","Biphasic high-grade carcinoma + sarcoma; regarded as a metaplastic carcinoma"],
+  m:["Συνήθως p53-abnormal","Usually p53-abnormal"],
+  t:["Σταδιοποίηση (FIGO 2023) και θεραπεία όπως το υψηλού βαθμού καρκίνωμα ενδομητρίου: χειρουργική σταδιοποίηση + καρβοπλατίνη-πακλιταξέλη","Staged (FIGO 2023) and treated as high-grade endometrial carcinoma: surgical staging + carboplatin-paclitaxel"],
+  p:["Κακή","Poor"],
+  h:["Καρκίνωμα μεταμφιεσμένο σε σάρκωμα: σταδιοποίηση και θεραπεία ως ενδομήτριο","A carcinoma in disguise: stage and treat as endometrial"]},
+ {id:"pec",g:"other",n:["PEComa","PEComa"],sub:["όγκος περιαγγειακών επιθηλιοειδών κυττάρων","perivascular epithelioid cell tumour"],
+  f:["Σπάνιο· μέρος σχετίζεται με οζώδη σκλήρυνση","Rare; some associated with tuberous sclerosis"],
+  d:["Επιθηλιοειδή κύτταρα με διαυγές/κοκκιώδες κυτταρόπλασμα γύρω από αγγεία","Epithelioid cells with clear/granular cytoplasm around vessels"],
+  m:["**HMB-45, Melan-A** + και δείκτες λείων μυϊκών· αλλοιώσεις TSC1/TSC2 ή σύντηξη TFE3","**HMB-45, Melan-A** + plus smooth muscle markers; TSC1/TSC2 alterations or TFE3 fusion"],
+  t:["Χειρουργική· προχωρημένο: **αναστολείς mTOR** (σιρόλιμους, nab-σιρόλιμους)","Surgery; advanced: **mTOR inhibitors** (sirolimus, nab-sirolimus)"],
+  p:["Ποικίλη· κίνδυνος ανάλογα με μέγεθος, μιτώσεις, νέκρωση, διήθηση","Variable; risk by size, mitoses, necrosis, infiltration"],
+  h:["PEComa = μελανοκυτταρικοί δείκτες + μυς· TSC → mTOR","PEComa = melanocytic markers + muscle; TSC → mTOR"]},
+ {id:"imt",g:"other",n:["Φλεγμονώδης μυοϊνοβλαστικός όγκος (IMT)","Inflammatory myofibroblastic tumour (IMT)"],
+  f:["Νεότερες γυναίκες· μπορεί να εμφανιστεί στην κύηση","Younger women; may present in pregnancy"],
+  d:["Μυοϊνοβλάστες σε μυξοειδές υπόστρωμα με φλεγμονώδη διήθηση","Myofibroblasts in myxoid stroma with inflammatory infiltrate"],
+  m:["**ALK** + · αναδιάταξη ALK","**ALK** +; ALK rearrangement"],
+  t:["Χειρουργική· προχωρημένο: **αναστολείς ALK** (π.χ. κριζοτινίμπη)","Surgery; advanced: **ALK inhibitors** (e.g. crizotinib)"],
+  p:["Συνήθως καλοήθης πορεία· μειοψηφία υποτροπιάζει","Usually benign course; a minority recur"],
+  h:["IMT = «I'M Talking ALK»","IMT = \"I'M Talking ALK\""]},
+ {id:"ntrk",g:"other",n:["Σάρκωμα με αναδιάταξη NTRK","NTRK-rearranged sarcoma"],
+  f:["Συνήθως τράχηλος, νεότερες γυναίκες","Usually cervix, younger women"],
+  d:["Ατρακτοκυτταρικό, μοιάζει με ινοσάρκωμα","Spindle cell, fibrosarcoma-like"],
+  m:["**Pan-TRK** +, συχνά S100 και CD34 +· σύντηξη NTRK1/2/3","**Pan-TRK** +, often S100 and CD34 +; NTRK1/2/3 fusion"],
+  t:["Χειρουργική· προχωρημένο: **αναστολείς TRK** (λαροτρεκτινίμπη, εντρεκτινίμπη)","Surgery; advanced: **TRK inhibitors** (larotrectinib, entrectinib)"],
+  p:["Ποικίλη","Variable"],
+  h:["NTRK → αναστολέας TRK","NTRK → TRK inhibitor"]},
+ {id:"erms",g:"other",n:["Εμβρυϊκό ραβδομυοσάρκωμα","Embryonal rhabdomyosarcoma"],sub:["βοτρυοειδές","botryoid"],
+  f:["Παιδιά και νέες γυναίκες· συνήθως τράχηλος","Children and young women; usually cervix"],
+  d:["Πολυποειδής μάζα «σαν τσαμπί σταφύλι»· cambium layer κάτω από το επιθήλιο","Grape-like polypoid mass; cambium layer beneath the epithelium"],
+  m:["Desmin, **myogenin, MyoD1** +· μεταλλάξεις DICER1 (τράχηλος)","Desmin, **myogenin, MyoD1** +; DICER1 mutations (cervix)"],
+  t:["Πολυπαραγοντική: χειρουργική + χημειοθεραπεία σε εξειδικευμένη ομάδα","Multimodal: surgery + chemotherapy by a specialist team"],
+  p:["Γενικά καλή στον βοτρυοειδή τύπο","Generally good in the botryoid type"],
+  h:["Τσαμπί σταφύλι στον τράχηλο νέας κοπέλας· DICER1","Bunch of grapes in a young girl's cervix; DICER1"]},
+ {id:"utro",g:"other",n:["UTROSCT","UTROSCT"],sub:["όγκος μήτρας που μοιάζει με όγκο φυλετικών χορδών ωοθήκης","uterine tumour resembling ovarian sex cord tumour"],
+  f:["Μέση ηλικία","Middle-aged women"],
+  d:["Μοτίβα φυλετικών χορδών (χορδές, δοκίδες) στο μυομήτριο","Sex cord-like patterns (cords, trabeculae) in the myometrium"],
+  m:["Inhibin, calretinin, SF1 +· σύντηξη NCOA2/NCOA3","Inhibin, calretinin, SF1 +; NCOA2/NCOA3 fusion"],
+  t:["Υστερεκτομή, ή εκτομή του όγκου αν επιθυμείται γονιμότητα","Hysterectomy, or tumour excision if fertility is desired"],
+  p:["Χαμηλό κακόηθες δυναμικό· σπάνιες υποτροπές","Low malignant potential; recurrences uncommon"],
+  h:["Ωοθήκη μέσα στη μήτρα: μιμείται φυλετικές χορδές","An ovary in the uterus: sex cord look-alike"]}
+];
+const SRT={
+ sT:["Σαρκώματα και σπάνιοι κακοήθεις όγκοι μήτρας","Uterine sarcomas and rare uterine malignancies"],
+ sD:["Φιλτράρετε ανά ομάδα· πατήστε μια γραμμή για λεπτομέρειες.","Filter by group; tap a row for details."],
+ tu:["Όγκος","Tumour"],dx:["Διάγνωση","Diagnosis"],mk:["Δείκτες / μοριακά","Markers / molecular"],txt:["Θεραπεία","Treatment"],pr:["Πρόγνωση","Prognosis"],who:["Ποιες","Who"],mn:["Μνημονικό","Mnemonic"],
+ rules:["<b>Βασικοί κανόνες:</b> Σε υποψία σαρκώματος <b>όχι morcellation</b>, αφαίρεση en bloc · σταδιοποίηση FIGO 2009 για LMS, ESS, UUS (IA ≤ 5 cm, IB > 5 cm) και αδενοσάρκωμα· καρκινοσάρκωμα όπως το ενδομήτριο (FIGO 2023) · <b>όχι ρουτίνα λεμφαδενεκτομή</b> σε LMS και ESS, μόνο αφαίρεση διογκωμένων λεμφαδένων · παραπομπή σε κέντρο αναφοράς· ο μοριακός έλεγχος (συντήξεις, ALK, NTRK) καθοδηγεί διάγνωση και στοχευμένη θεραπεία.","<b>Key rules:</b> Suspected sarcoma: <b>no morcellation</b>, en bloc removal · FIGO 2009 staging for LMS, ESS, UUS (IA ≤ 5 cm, IB > 5 cm) and adenosarcoma; carcinosarcoma as endometrial (FIGO 2023) · <b>no routine lymphadenectomy</b> in LMS and ESS, remove enlarged nodes only · refer to a reference centre; molecular testing (fusions, ALK, NTRK) guides diagnosis and targeted therapy."],
+ src:["Σύνοψη για το site, όχι οδηγία ΕΜΓΕ. Πηγές: ESGO/EURACAN/GCIG guidelines for uterine sarcomas (2024)· WHO Classification of Female Genital Tumours, 5η έκδ. (2020). Ελέγξτε με το πλήρες κείμενο.","Summary written for this site, not an HSOG guideline. Sources: ESGO/EURACAN/GCIG guidelines for uterine sarcomas (2024); WHO Classification of Female Genital Tumours, 5th ed. (2020). Check against the full text."],
+ gT:["Παιχνίδι: ποιος όγκος είναι;","Game: which tumour is it?"],gD:["Ένα στοιχείο (δείκτης, εικόνα ή μνημονικό), τέσσερις επιλογές.","One clue (marker, histology or mnemonic), four choices."],
+ cM:["Δείκτες / μοριακά","Markers / molecular"],cD:["Ιστολογία","Histology"],cH:["Μνημονικό","Mnemonic"],cT:["Θεραπεία","Treatment"],
+ streak:["Σερί","Streak"],best:["Ρεκόρ","Best"]
+};
+let SAR={f:"",o:"",q:null,a:null,ok:0,n:0,st:0,best:store.get("mg-sarbest",0)};
+const sbb=x=>obb(x);
+function srTable(){const rows=SR.filter(r=>!SAR.f||r.g===SAR.f);
+  return `<div class="ochips">${Object.entries(SRG).map(([k,[l,c]])=>`<button class="ochip ${kc(c)}${SAR.f===k?" on":""}" data-osr="${k}"><i></i>${L(l)}</button>`).join("")}${SAR.f?`<button class="ochip k-mut" data-osr=""><i></i>${L(OT.all)}</button>`:""}</div>
+  <div class="ohd sr"><span>${L(SRT.tu)}</span><span>${L(SRT.mk)}</span><span>${L(SRT.txt)}</span><span>${L(SRT.pr)}</span></div>
+  <div class="otab">${rows.map(r=>{const on=SAR.o===r.id;return `<div class="orow sr ${kc(SRG[r.g][1])}${on?" on":""}" data-osro="${r.id}" role="button" tabindex="0" aria-expanded="${on}"><span><b class="nm">${esc(L(r.n))}</b>${r.sub?`<small>${esc(L(r.sub))}</small>`:""}<small>${esc(L(r.f))}</small></span><span data-l="${L(SRT.mk)}">${sbb(r.m)}</span><span data-l="${L(SRT.txt)}">${sbb(r.t)}</span><span data-l="${L(SRT.pr)}">${sbb(r.p)}</span>${on?`<div class="srx"><p><b>${L(SRT.dx)}:</b> ${sbb(r.d)}</p><p class="srh"><b>${L(SRT.mn)}:</b> ${esc(L(r.h))}</p></div>`:""}</div>`}).join("")}</div>`}
+function srNew(){const r=SR[Math.floor(Math.random()*SR.length)];const ks=["m","d","h"].concat(["lms","lgess","cs","pec","imt","ntrk"].includes(r.id)?["t"]:[]);let k=ks[Math.floor(Math.random()*ks.length)];
+  const pool=SR.filter(x=>x.id!==r.id).sort(()=>Math.random()-.5).slice(0,3).map(x=>x.id);
+  const opts=[r.id,...pool].sort(()=>Math.random()-.5);SAR.q={id:r.id,k,opts};SAR.a=null;SAR.n++}
+function srGame(){
+  if(!SAR.q)return `<p class="d">${L(SRT.gD)}</p><button class="btn pri" data-osrn>${L(OT.qGo)}</button>`;
+  const r=SR.find(x=>x.id===SAR.q.id),a=SAR.a,k=SAR.q.k;const lab={m:SRT.cM,d:SRT.cD,h:SRT.cH,t:SRT.cT}[k];
+  let clue=L(r[k]);if(k==="h")clue=clue.replace(/→ LMS$/,"→ ?").replace(/«?Stumped»?|PEComa|IMT|UUS/g,"???");
+  const nm=id=>L(SR.find(x=>x.id===id).n);
+  return `<div class="oqh"><span>${L(OT.qQ)} ${SAR.n} · ${L(SRT.streak)} ${SAR.st} · ${L(SRT.best)} ${SAR.best}</span><span>${L(OT.qS)}: <b>${SAR.ok}</b> / ${SAR.n-(a?0:1)}</span></div>
+  <div class="srclue"><span class="pill k-mut">${L(lab)}</span><div>${obb([clue,clue])}</div></div>
+  <div class="srop">${SAR.q.opts.map(id=>`<button data-osra="${id}" class="${a?(id===r.id?"ok":id===a?"bad":""):""}"${a?" disabled":""}>${esc(nm(id))}</button>`).join("")}</div>
+  ${a?`<div class="ov ${kc(a===r.id?"ok":"bad")}"><div class="big">${L(a===r.id?OT.qOk:OT.qNo)}: ${esc(nm(r.id))}</div><p><b>${L(SRT.mn)}:</b> ${esc(L(r.h))}</p></div><p style="margin:12px 0 0"><button class="btn pri" data-osrn>${L(OT.qN)}</button></p>`:""}`}
+function srCard(){return `<div class="onc-card" id="onc-sr"><h3>${L(SRT.sT)}</h3><p class="d">${L(SRT.sD)}</p><div id="onc-srt">${srTable()}</div>
+  <div class="orule">${L(SRT.rules)}</div><p class="osrc">${L(SRT.src)}</p></div>
+  <div class="onc-card"><h3>${L(SRT.gT)}</h3><div id="onc-srg">${srGame()}</div></div>`}
+document.addEventListener("click",e=>{const t=e.target.closest("[data-osr],[data-osro],[data-osrn],[data-osra]");if(!t||!t.closest("#onc"))return;const d=t.dataset;const up=(s,f)=>{const el=$(s);if(el)el.innerHTML=f()};
+  if(d.osr!=null){SAR.f=SAR.f===d.osr?"":d.osr;up("#onc-srt",srTable)}
+  else if(d.osro!=null){if(e.target.closest("a"))return;SAR.o=SAR.o===d.osro?"":d.osro;up("#onc-srt",srTable)}
+  else if(d.osrn!=null){srNew();up("#onc-srg",srGame)}
+  else if(d.osra!=null){if(SAR.a)return;SAR.a=d.osra;if(d.osra===SAR.q.id){SAR.ok++;SAR.st++;if(SAR.st>SAR.best){SAR.best=SAR.st;store.set("mg-sarbest",SAR.best)}}else SAR.st=0;up("#onc-srg",srGame)}
+});
+document.addEventListener("keydown",e=>{const t=e.target.closest&&e.target.closest("[data-osro]");if(t&&(e.key==="Enter"||e.key===" ")){e.preventDefault();t.click()}});
 return {ONC,oncInner};
 })();
 function vTools(){
